@@ -1,0 +1,24 @@
+{
+    "protected_guilds": [],
+    "admin_roles": [],
+    "protected_channels": [],
+    "protected_roles": [],
+    "thresholds": {
+        "ban_spam": 5,
+        "kick_spam": 5,
+        "role_spam": 3,
+        "channel_spam": 3,
+        "webhook_spam": 5
+    },
+    "time_window": 10,
+    "enabled": true,
+    "notes": {
+        "protected_guilds": "List of guild IDs to protect",
+        "admin_roles": "Roles that bypass protection",
+        "protected_channels": "Channel IDs to protect from deletion",
+        "protected_roles": "Role IDs to protect from deletion",
+        "thresholds": "Number of actions within time_window to trigger protection",
+        "time_window": "Time period in seconds for detecting spam",
+        "enabled": "Global enable/disable for antinuke protection"
+    }
+}
