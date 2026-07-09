@@ -1,0 +1,19 @@
+{
+  "name": "sentinel-antinuke",
+  "version": "1.0.0",
+  "description": "Sentinel - A Discord antinuke bot with every antinuke module",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "lint": "node --check src/index.js && for f in $(find src -name '*.js'); do node --check \"$f\"; done"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  },
+  "license": "MIT"
+}

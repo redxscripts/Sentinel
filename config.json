@@ -1,0 +1,20 @@
+{
+  "token": "YOUR_BOT_TOKEN_HERE",
+  "clientId": "YOUR_APPLICATION_ID_HERE",
+  "prefix": "!",
+  "owners": [],
+  "database": {
+    "path": "./database/guilds.json"
+  },
+  "antinuke": {
+    "defaultEnabled": true,
+    "defaultPunishment": "ban",
+    "defaultThreshold": 3,
+    "defaultTimeframe": 10000,
+    "ignoredBots": false
+  },
+  "logs": {
+    "enabled": true,
+    "style": "EMBED"
+  }
+}
